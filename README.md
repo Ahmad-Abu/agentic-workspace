@@ -1,0 +1,1 @@
+This repo contains my agentic file structure for agentic development
